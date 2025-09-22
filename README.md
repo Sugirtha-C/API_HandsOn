@@ -1,8 +1,8 @@
 # API Automation Projects
 
 ## 📌 Overview
-This repository contains my API automation work using **Java + RestAssured + TestNG**, along with Postman evidence files.  
-It includes both **capstone projects** and **hackathon work**, as well as supporting practice frameworks.
+This repository contains my API automation work using **Java + RestAssured + TestNG**, along with **Postman test evidence files**.  
+It includes both **capstone projects** and **hackathon work**, plus supporting practice frameworks.
 
 ## 🚀 Key Projects
 1. **Pet Swagger API – Capstone**  
@@ -14,6 +14,11 @@ It includes both **capstone projects** and **hackathon work**, as well as suppor
    - Automated employee CRUD APIs.  
    - Covers GET, POST, PUT, DELETE flows with RestAssured.  
    - 📂 [Project Code](./api_hackathon)
+
+3. **Postman Evidence Files**  
+   - Contains Postman test cases and Excel-based artifacts.  
+   - Complements automated RestAssured frameworks with manual/exploratory validation.  
+   - 📂 [Postman References](./postman_artifacts)
 
 ## 📂 Structure
 - `/practice` → Practice frameworks and demos  
